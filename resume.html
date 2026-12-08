@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Professional Resume</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    padding: 30px;
+}
+.resume {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    display: grid;
+    grid-template-columns: 30% 70%;
+    box-shadow: 0 0 12px #ccc;
+}
+header {
+    grid-column: 1 / 3;
+    border-bottom: 3px solid #12385b;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+h1 {
+    color: #12385b;
+    margin-bottom: 5px;
+}
+h2 {
+    color: #12385b;
+    border-bottom: 2px solid #d5e3f2;
+    padding-bottom: 5px;
+    font-size: 18px;
+}
+.sidebar {
+    background: #e8f0fa;
+    padding: 15px;
+}
+.main {
+    padding: 0 20px;
+}
+p, li {
+    line-height: 1.6;
+    font-size: 14px;
+}
+button {
+    padding: 12px 20px;
+    background: #12385b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+@media print {
+    body { background: white; padding: 0; }
+    button { display: none; }
+    .resume { box-shadow: none; }
+}
+</style>
+</head>
+
+<body>
+
+<center>
+<button onclick="window.print()">Download Resume as PDF</button>
+</center>
+
+<div class="resume">
+
+<header>
+<h1>YOUR FULL NAME</h1>
+<h3>Software Developer | Fresher</h3>
+<p>
+Email: yourmail@gmail.com |
+Phone: +91 XXXXX XXXXX<br>
+Location: Your City, India
+</p>
+</header>
+
+<div class="sidebar">
+
+<h2>ABOUT ME</h2>
+<p>
+Motivated and hardworking individual
+with an interest in technology,
+learning and professional growth.
+</p>
+
+<h2>SKILLS</h2>
+<ul>
+<li>HTML & CSS</li>
+<li>Python</li>
+<li>Java</li>
+<li>JavaScript</li>
+<li>Communication</li>
+<li>Problem Solving</li>
+</ul>
+
+<h2>LANGUAGES</h2>
+<ul>
+<li>English</li>
+<li>Tamil</li>
+<li>Hindi</li>
+</ul>
+
+<h2>INTERESTS</h2>
+<ul>
+<li>Technology</li>
+<li>Reading</li>
+<li>Learning</li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<h2>CAREER OBJECTIVE</h2>
+<p>
+To obtain an opportunity in a reputed
+organization where I can apply my skills,
+gain experience and contribute to the team.
+</p>
+
+<h2>EDUCATION</h2>
+<p>
+<b>Degree / Course Name</b><br>
+College Name<br>
+Year: 20XX - 20XX
+</p>
+
+<p>
+<b>Higher Secondary (12th)</b><br>
+School Name<br>
+Percentage: XX%
+</p>
+
+<h2>PROJECTS</h2>
+<p>
+<b>Project Title</b><br>
+Describe your project, technologies used
+and your contribution.
+</p>
+
+<h2>CERTIFICATIONS</h2>
+<ul>
+<li>Certification Name</li>
+<li>Online Course Name</li>
+</ul>
+
+<h2>ACHIEVEMENTS</h2>
+<ul>
+<li>Mention your achievements here.</li>
+</ul>
+
+<h2>DECLARATION</h2>
+<p>
+I hereby declare that the information
+provided above is true to the best of
+my knowledge.
+</p>
+
+</div>
+</div>
+</body>
+</html>
