@@ -1,0 +1,54 @@
+<html>
+    <head>
+        <title>Java Script</title>
+        <style>
+            button{
+                background-color: red ;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Java Script</h1>
+        <button onclick="alert('Hello Im Js')">Inline Js</button>
+        <button>Internal Js</button>
+        <script>
+            const a = 100;
+            const b = 200;
+            const c = '100';
+            console.log(a);
+            document.writeln(a);
+            document.writeln(b);
+            console.log(a+b);
+            document.writeln("Sum of two numbers:",a+b)
+            document.writeln(a==c);
+            document.writeln(a===c);
+            // IF ELSE
+            if(a==c){
+                document.writeln("True");
+            }else{
+                document.writeln("False");
+            }
+            // FOR LOOP
+            for(let i=0;i<=10;i++){
+                document.writeln(i);
+            }
+            // WHILE
+            let f=0
+            while(f<=10){
+                document.write(f);
+                f++;
+            }
+             // DO WHILE
+            let d = 0;
+            do{
+            document.write(d);
+            d++;
+            }while(d<=10)
+            //PROMPT TYPE
+            let m = Number(prompt("Enter First Value"));
+            let n = Number(prompt("Enter second Value"));
+            console.log(m+n);
+            document.writeln("Sum of two numbers:",m+n)
+        </script>
+    </body>
+</html>
