@@ -1,0 +1,162 @@
+<html>
+<head>
+<title>College Event</title>
+<style>
+body::before{ content: ""; position: fixed; top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background-image: url("./image.png"); background-size: cover;
+background-position: center; opacity: 0.7;
+z-index: -1;}
+
+.details{
+    text-align: center;
+}
+
+
+nav{
+background-color: rgb(255, 57, 57); padding: 10px;
+margin: 0;}
+
+
+nav a{
+margin-right: 15px; text-decoration: none;
+color: rgb(255, 255, 255);}
+
+
+table, th, td{
+border: 1px solid rgb(0, 0, 0); border-collapse: collapse; padding: 10px;
+margin: auto;
+text-align: center;}
+
+
+section{margin: 20px;}
+
+
+input, textarea{
+width: 200px; 
+margin: 8px;
+}
+
+.reg-box{ width: 300px;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid white; 
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.5); color: white;
+}
+
+.speak{ width: 300px;
+    margin: auto;
+padding: 20px;
+border: 2px solid white;
+border-radius: 10px;
+background-color: rgba(0, 0, 0, 0.5); 
+color: white;
+text-align: center;}
+
+
+
+
+.speak-box{ display: flex;
+justify-content: center; 
+gap: 20px;
+flex-wrap: wrap;
+}
+</style>
+</head>
+<body>
+<nav>
+<a href="#home">Home</a>
+<a href="#details">Details</a>
+<a href="#schedule">Schedule</a>
+<a href="#speakers">Speakers</a>
+<a href="#register">Register</a>
+<a href="#contact">Contact</a>
+</nav>
+<section id="home">
+<h1 style="font-family: Arial, Helvetica, sans-serif; font-size: 40;text-align: center;">DEPARTMENTAL DAY</h1>
+<p style="font-size: 15px;" >Welcome You All For the Departmental Day of Events!<br>
+Join us see an exiciting events which is conducted by the department.<br>
+
+This event will helps students to bring out their talents and for the winner they are giving price money</p>
+</section>
+<section class="details">
+<h2>Event Details</h2>
+<p style="font-size: 15px;">Date: 2nd to 4th December</p>
+<p style="font-size: 20px;">Venue: Alfresco Hall 1 & 2</p>
+<p style="font-size: 15px;">Time: 9:00 AM</p>
+</section>
+<section id="schedule">
+<h2 style="text-align: center;">Schedule</h2>
+<table>
+<tr>
+<th>Time</th>
+<th>Event</th>
+</tr>
+<tr>
+<td>9:00 AM</td>
+<td>Inauguration</td>
+</tr>
+<tr>
+<td>10:00 AM</td>
+<td>Guest Speaker</td>
+</tr>
+<tr>
+<td>11:00 AM</td>
+<td>Starting the event</td>
+</tr>
+</table>
+</section>
+<section id="speakers">
+<h2 style="text-align: center;">Guests</h2>
+<div class="speak-box">
+<div class="speak">
+<p style="font-size: 20px;">Premanand Shetty - Chancellor of Alliance</p>
+</div>
+<div class="speak">
+<p style="font-size: 20px;">B. Priestly Shan - Vice Chancellor of Alliance</p>
+</div>
+</div>
+<h2 style="text-align: center;">Events</h2>
+<div style="display: flex; justify-content: center; gap: 30PX; text-align: center;">
+<div>  
+<img src="./dieter_g-birds-2672101_1920.jpg" width="150px" height="150px" >
+<p>music</p>
+</div>
+<div>  
+<img src="./istockphoto-1633371930-1024x1024.jpg" width="150px" height="150px" >
+<p>drama playing</p>
+</div>
+<div>  
+<img src="./lakshupix-dancer-7567925_1920.jpg" width="150px" height="150px" >
+<p>dancing</p>
+</div>
+<div>  
+<img src="./istockphoto-916512368-1024x1024.jpg" width="150px" height="150px" >
+<p>acting</p>
+</div>
+</div>
+</div>
+
+</section>
+<section id="register">
+<div class="reg-box">
+<h2>Registration Form</h2>
+<p>Join Us! Register Now!</p>
+<form>
+<input type="text" placeholder="Name"><br>
+<input type="email" placeholder="Email"><br>
+<input type="number" placeholder="Phone No"><br>
+<input type="submit" value="Register">
+</form>
+</div>
+</section>
+<section id="contact">
+<h2>Contact Us!</h2>
+<p>Email: alliancefilmfest@gmail.com</p>
+<p>Phone: +91 80XXX 454XX</p>
+</section>
+</body>
+</html>
